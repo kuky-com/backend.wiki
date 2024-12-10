@@ -1,7 +1,7 @@
 # Kuky backend infrastructure
  The backend server is hosted on AWS, account number `608961235058`, region `ap-southeast-2` in a ECS cluster. The service runs on Fargate.
  - Staging API endpoint [https://dev.api.kuky.com](https://dev.api.kuky.com)
- - Production API endpoint [https://dev.api.kuky.com]](https://dev.api.kuky.com)
+ - Production API endpoint [https://dev.api.kuky.com](https://dev.api.kuky.com)
 ## Clusters
 Each environment (staging/prod) has its own separate ECS cluster  
  - Staging cluster: [KukyStaging](https://ap-southeast-2.console.aws.amazon.com/ecs/v2/clusters/KukyStaging/services?region=ap-southeast-2)
