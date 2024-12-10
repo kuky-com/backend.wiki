@@ -46,6 +46,8 @@ An **Application Load Balancer** (ALB) is used to route traffic to the backend c
 
 
 ## CI/CD
+
+
 ### Environment Variables and Secrets Management
 
 Environment variables and secrets are configured and managed within the **Settings > Actions** section for each environment.
