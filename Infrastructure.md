@@ -63,4 +63,4 @@ Authentication is handled using an AWS OIDC (OpenID Connect) provider linked to 
 
 ### Deployments
 
-https://github.com/kuky-com/backend/actions/workflows/aws.yaml
+Can be seen [here](https://github.com/kuky-com/backend/actions/workflows/aws.yaml)
