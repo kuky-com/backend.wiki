@@ -58,7 +58,7 @@ Authentication is handled using an AWS OIDC (OpenID Connect) provider linked to 
 
 ### Branch Deployment Strategy
 
-- The `master` branch is configured to deploy to the **KukyProduction** environment.
+- The `main` branch is configured to deploy to the **KukyProduction** environment.
 - The `dev` branch is configured to deploy to the **KukyStaging** environment.
 
 ### Deployments
